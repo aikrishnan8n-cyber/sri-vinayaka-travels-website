@@ -1,0 +1,5 @@
+Image update notes:
+- sri-vinayaka-travels-logo.webp is an exact, byte-for-byte copy of the full square logo image supplied by the business owner. It is shown using object-fit: contain.
+- hero-scene.webp is the existing approved wide Tirupati temple + green hills + multiple vehicles hero composition. It is retained unchanged (2216 x 744 pixels).
+- Vehicle and destination cards request high-resolution model-specific / landmark / travel photographs from Wikimedia Commons and Pexels. Review IMAGE_CREDITS.md for exact source pages and licenses.
+- Existing local image crops remain as per-image fallback files if a remote image does not load. External photographs require an internet connection in the visitor's browser.
